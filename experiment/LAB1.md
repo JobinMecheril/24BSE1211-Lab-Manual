@@ -23,6 +23,12 @@ Write and execute foundational Python programs demonstrating: (1) Hello World, (
 ### Python Code
 <img width="1040" height="202" alt="image" src="https://github.com/user-attachments/assets/b6a9f1e7-b115-4fcd-971d-98afa1264ae1" />
 
+<img width="547" height="257" alt="image" src="https://github.com/user-attachments/assets/62109d75-e551-43b1-ae13-9e00ef82e90a" />
+
+<img width="614" height="471" alt="image" src="https://github.com/user-attachments/assets/884330a6-26ac-47a6-9d26-fa79e180f245" />
+
+<img width="609" height="333" alt="image" src="https://github.com/user-attachments/assets/17b5bb87-0869-4a6d-95e9-1f339441be8a" />
+
 
 
 ### Result and Discussion
