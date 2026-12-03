@@ -37,4 +37,4 @@ Practiced vectorized array creation, slicing, and broadcasting in `NumPy`, exact
 
 ---
 
-Link to Colab File [Colab File](https://colab.research.google.com/drive/1CmwSmBFoNC48hXvEXPhn14-HFvRe9-lX?usp=sharing)
+Link to Colab File [Colab Link](https://colab.research.google.com/drive/1CmwSmBFoNC48hXvEXPhn14-HFvRe9-lX?usp=sharing)
